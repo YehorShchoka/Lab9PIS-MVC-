@@ -5,7 +5,7 @@
         public int Calculate(int targetSteps, int days)
         {
             var goal = new FitnessGoal(targetSteps, days);
-            return goal.StepsPerDay;
+            return goal.StepsPerDay();
         }
     }
 }

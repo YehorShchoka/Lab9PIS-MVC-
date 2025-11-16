@@ -2,22 +2,25 @@
 {
     public class FitnessGoal
     {
-        public int TargetSteps { get; set; }
-        public int Days { get; set; }
+        int targetSteps;
+        int days;
 
-        public FitnessGoal(int targetSteps, int days)
+        public FitnessGoal(int x, int y)
         {
-            TargetSteps = targetSteps;
-            Days = days;
+            targetSteps = x;
+            days = y;
         }
 
-        public int StepsPerDay
+        public FitnessGoal()
         {
-            get
-            {
-                if (Days <= 0 || TargetSteps <= 0) return 0;
-                return TargetSteps / Days;
-            }
+            targetSteps = 100;
+            days = 10;
+        }
+
+        public int StepsPerDay()
+        {
+                if (days <= 0 || targetSteps <= 0) return 0;
+                return targetSteps / days;
         }
     }
 }
